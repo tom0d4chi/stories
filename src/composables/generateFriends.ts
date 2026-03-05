@@ -1,4 +1,4 @@
-import type { User } from './types/User.ts'
+import type { User } from '../types/User.ts'
 
 import { faker } from "@faker-js/faker";
 import { ref, onMounted, type Ref } from 'vue'
@@ -17,7 +17,8 @@ export function useFriends(){
                 story: Array.from({ length: faker.number.int({ min: 0, max: 5 }) }, () => ({
                     image: faker.image.urlPicsumPhotos({
                         height: 1920,
-                        width: 1080
+                        width: 1080,
+                        blur: 0
                     }),
                     duration: faker.number.int({ min: 3, max: 10 }),
                 })),

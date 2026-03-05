@@ -1,5 +1,6 @@
 <template>
-  <div class="flex flex-col w-16 gap- items-center">
+  <div
+      class="flex flex-col w-16 gap-1 items-center">
     <img
         :src="friend.avatar"
         :alt="`${friend.handle}'s profile picture`"
